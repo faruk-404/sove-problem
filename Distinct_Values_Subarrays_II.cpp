@@ -19,17 +19,21 @@ using namespace std;
 const int N = 3e5 + 5;
 
 void solve() {
-    int n,k;
-    cin >> n>>k;
+    int n, k;
+    cin >> n >> k;
     vector<int> a(n);
     for (auto& i : a) cin >> i;
-    set<int> st;
-    int mx = 0;
+    map<int, int> mp;
+    ll mx = 0;
     for (int r = 0, l = 0; r < n; r++) {
-        while (st.size()>k) st.erase(a[l++]);
-        st.insert(a[r]);
-        mx = max(mx, (int)st.size());
-        dbg(st);
+        mp[a[r]]++;
+        while (mp.size() > k) {
+            if (mp[a[l]] > 1) mp[a[l]]--;
+            else mp.erase(a[l]);
+            l++;
+        }
+        mx += (r - l + 1);
+        // dbg_grid(mp);
     }
     cout << mx << nl;
 }

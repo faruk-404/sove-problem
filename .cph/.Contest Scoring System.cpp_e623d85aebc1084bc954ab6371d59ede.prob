@@ -1,0 +1,1 @@
+{"name":"Local: Contest Scoring System","url":"c:\\Coding\\sove-problem\\Contest Scoring System.cpp","tests":[{"id":1797216328595,"input":"3\n500 2 150 30 1\n1000 4 200 100 3\n800 3 100 0 0","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Coding\\sove-problem\\Contest Scoring System.cpp","group":"local","local":true}

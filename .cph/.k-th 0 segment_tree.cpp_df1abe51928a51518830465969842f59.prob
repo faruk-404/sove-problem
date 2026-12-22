@@ -1,0 +1,1 @@
+{"name":"Local: k-th 0 segment_tree","url":"c:\\Coding\\sove-problem\\k-th 0 segment_tree.cpp","tests":[{"id":1797663988192,"input":"8 2\n0 1 1 0 1 0 0 1\n2 3\n2 1\n","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Coding\\sove-problem\\k-th 0 segment_tree.cpp","group":"local","local":true}

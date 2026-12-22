@@ -1,0 +1,1 @@
+{"name":"Local: dijktra_turm_curd_used_shortage_path","url":"c:\\Coding\\sove-problem\\dijktra_turm_curd_used_shortage_path.cpp","tests":[{"id":1797756279408,"input":"3 4\n1 2 3\n2 1 5\n2 3 1\n1 3 7","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Coding\\sove-problem\\dijktra_turm_curd_used_shortage_path.cpp","group":"local","local":true}

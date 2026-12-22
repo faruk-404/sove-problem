@@ -43,7 +43,7 @@ void update(int node, int l, int r, int idx, ll val) {
     seg[node] = min(seg[node * 2], seg[node * 2 + 1]);
 }
 ll query(int node, int l, int r, int ql, int qr) {
-    if (r < ql || l > qr) return INT_MAX;
+    if (r < ql || l > qr) return LLONG_MAX;
     if (l >= ql && r <= qr) return seg[node];
     int mid = l + (r - l) / 2;
     ll left = query(node * 2, l, mid, ql, qr);
@@ -51,27 +51,22 @@ ll query(int node, int l, int r, int ql, int qr) {
     return min(left, right);
 }
 void solve() {
-    int n, q;
-    cin >> n >> q;
+    int n, m;
+    cin >> n >> m;
     for (int i = 1; i <= n; i++) cin >> a[i];
     build(1, 1, n);
-    while (q--) {
-        int x, y, z;
-        cin >> x >> y >> z;
-        y++;
-        if (x == 2) {
-            cout << query(1, 1, n, y, z) << nl;
-
-        } else {
-            update(1, 1, n, y, z);
-        }
+    for (int i = 0; i < m; i++) {
+        int x, idx, val;
+        cin >> x >> idx >> val;
+        if (x == 1) update(1, 1, n, idx + 1, val);
+        else cout << query(1, 1, n, idx + 1, val) << nl;
     }
 }
 int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
     int t = 1;
-    // cin>>t;
+    // cin >> t;
     while (t--) solve();
     return 0;
 }
